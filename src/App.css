@@ -1,0 +1,17 @@
+.parent {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.cardstyle {
+  border: 1px solid #000;
+  padding: 10px;
+  text-align: center;
+  width: 150px;
+}
+
+.cardstyle img {
+  width: 100%;
+  height: auto;
+}

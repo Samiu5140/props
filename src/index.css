@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f0f0f0;
+}
+
+/* Container holding all cards */
+.parent {
+  display: flex;               /* Flex layout */
+  flex-wrap: wrap;             /* Wrap cards to next line on small screens */
+  justify-content: center;     /* Center cards horizontally */
+  gap: 20px;                   /* Space between cards */
+  padding: 40px;
+}
+
+/* Individual card styling */
+.cardstyle {
+  background-color: #f3eaea;      /* White card background */
+  border-radius: 10px;         /* Rounded corners */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* Soft shadow */
+  width: 200px;                /* Fixed width for each card */
+  text-align: center;          /* Center text */
+  padding: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+
+.cardstyle:hover {
+  transform: translateY(-5px);   /* Slight lift on hover */
+  box-shadow: 0 10px 15px rgba(0,0,0,0.2);
+}
+
+/* Card image styling */
+.cardstyle img {
+  width: 100%;               /* Image fills card width */
+  height: 150px;             /* Fixed height */
+  object-fit: cover;         /* Crop if needed */
+  border-radius: 10px;       /* Match card rounding */
+  margin-bottom: 15px;
+}
+
+/* Card title */
+.cardstyle h2 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Card paragraph */
+.cardstyle p {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+/* Card button */
+.cardstyle button {
+  padding: 10px 15px;
+  background-color: #007bff;   /* Nice blue button */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cardstyle button:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .cardstyle {
+    width: 100%;  /* Cards take full width on mobile */
+  }
+}
